@@ -1,0 +1,10 @@
+{
+    "alice": {
+        "balance": 1000,
+        "nfts": []
+    },
+    "bob": {
+        "balance": 500,
+        "nfts": []
+    }
+}

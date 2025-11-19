@@ -1,0 +1,11 @@
+{
+    "1": {
+        "name": "Cool NFT",
+        "owner": "alice",
+        "base_price": 100,
+        "current_price": 100,
+        "file": "nft1.png",
+        "sold": true,
+        "timestamp": 1700000000
+    }
+}
